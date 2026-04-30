@@ -1,3 +1,5 @@
+import 'package:figma_project/screens/loginorsign.dart';
+import 'package:figma_project/screens/onboarding2.dart';
 import 'package:flutter/material.dart';
 
 
@@ -58,12 +60,17 @@ class _Onboarding1State extends State<Onboarding1> {
           ),
      const SizedBox(width: 12),
 
-    const Text(
-    "skip",
-    style: TextStyle(
-        fontWeight: FontWeight.bold, fontSize: 18,
-    ),
-    ),
+                GestureDetector(
+                  onTap: () => Navigator.pushAndRemoveUntil(
+                    context,
+                    MaterialPageRoute(builder: (_) => const Loginorsign()),
+                        (route) => false,
+                  ),
+                  child: const Text(
+                    "skip",
+                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
+                  ),
+                ),
     ],
     ),
           ),
@@ -100,7 +107,7 @@ class _Onboarding1State extends State<Onboarding1> {
 
             const SizedBox(height: 20),
 
-            // continue button
+            // next button
             Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
               child: SizedBox(
@@ -108,7 +115,8 @@ class _Onboarding1State extends State<Onboarding1> {
                 height: 55,
                 child: ElevatedButton(
                     onPressed: (){
-
+                      Navigator.push(context, MaterialPageRoute(builder: (context) => Onboarding2()),
+                      );
                     },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.deepPurple,
@@ -117,7 +125,7 @@ class _Onboarding1State extends State<Onboarding1> {
                     ),
                   ),
                   child: const Text(
-                    "CONTINUE",
+                    "NEXT",
                     style: TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.w600,

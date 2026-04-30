@@ -1,5 +1,5 @@
+import 'package:figma_project/screens/getstarted.dart';
 import 'package:flutter/material.dart';
-import 'package:figma_project/onboarding1.dart';
 
 
 class Splashscreen extends StatefulWidget {
@@ -18,7 +18,8 @@ class _SplashscreenState extends State<Splashscreen> {
   }
   void _navigateToOnboarding1() async {
     await Future.delayed(const Duration(seconds: 3));
-    Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=> const Onboarding1()),
+    if (!mounted) return;
+    Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=> const Getstarted()),
     );
   }
 

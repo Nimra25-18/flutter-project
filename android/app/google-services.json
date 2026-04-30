@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "58303138504",
+    "project_id": "meditation-b8593",
+    "storage_bucket": "meditation-b8593.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58303138504:android:cf4d3222568ea74804b3fd",
+        "android_client_info": {
+          "package_name": "com.example.figma_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5oFQWZGOwipBpUtjUq9oBGXtigfPwLTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
